@@ -1,0 +1,31 @@
+{
+  "name": "zang-x-vanss",
+  "version": "0.6.0",
+  "description": "ZANG X バンズ — WhatsApp Bot (Node.js ESM + Baileys, Pairing Code)",
+  "main": "ZAHRA/zang.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ZAHRA/zang.js",
+    "dev": "node --watch zang.js"
+  },
+  "author": "VANSS X バンズ",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@napi-rs/canvas": "^0.1.65",
+    "@whiskeysockets/baileys": "latest",
+    "api-autoresbot": "latest",
+    "axios": "^1.7.9",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "fs-extra": "^11.2.0",
+    "jsqr": "^1.4.0",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5"
+  }
+}
